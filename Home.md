@@ -1,1 +1,1 @@
-The discussion about mediawiki-canasta is hosted at [mediawiki.org > Project Canasta/Infrastructure solution](https://www.mediawiki.org/wiki/Project_Canasta/Infrastructure_solution).
+The discussion about dataspects/mediawiki-manager is hosted at [mediawiki.org > Project Canasta/Infrastructure solution](https://www.mediawiki.org/wiki/Project_Canasta/Infrastructure_solution).
